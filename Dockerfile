@@ -1,4 +1,4 @@
-FROM de.icr.io/erp_dev/ubuntu-noble:20261110 as base_hardened
+FROM de.icr.io/erp_dev/ubuntu-noble:20261110.1 as base_hardened
 
 SHELL ["/bin/bash", "-c"]
 
